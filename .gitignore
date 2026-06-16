@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Generated output
+images/
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+uv.lock
+
+# System
+.DS_Store
+
+# Files
+*.tsv
+*.csv
+*.txt

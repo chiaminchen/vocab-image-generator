@@ -1,0 +1,16 @@
+[project]
+name = "vocab-image-generator"
+version = "0.1.0"
+description = "Generate vocabulary illustrations from a TSV file using Gemini image models."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+vocab-image-generator = "main:main"
+
+[tool.uv]
+package = false
